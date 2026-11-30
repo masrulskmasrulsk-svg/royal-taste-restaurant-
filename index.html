@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Taste Restaurant</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+body{
+ font-family:Arial,sans-serif;
+ background:#111;
+ color:white;
+}
+header{
+ background:#171717;
+ padding:20px 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+.logo{
+ color:#e9a23b;
+ font-size:25px;
+ font-weight:bold;
+}
+nav a{
+ color:white;
+ text-decoration:none;
+ margin-left:20px;
+ font-size:14px;
+}
+nav a:hover{color:#e9a23b;}
+
+.hero{
+ min-height:85vh;
+ background:linear-gradient(#0008,#0009),
+ url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400')
+ center/cover;
+ display:flex;
+ align-items:center;
+ padding:8%;
+}
+.hero-content{max-width:600px;}
+.hero h1{
+ font-size:55px;
+ margin-bottom:20px;
+}
+.hero h1 span{color:#e9a23b;}
+.hero p{
+ color:#ddd;
+ line-height:1.8;
+ margin-bottom:25px;
+}
+.btn{
+ display:inline-block;
+ background:#e9a23b;
+ color:#111;
+ padding:13px 25px;
+ border-radius:5px;
+ text-decoration:none;
+ font-weight:bold;
+ border:none;
+ cursor:pointer;
+}
+
+section{padding:75px 8%;}
+.section-title{
+ text-align:center;
+ margin-bottom:40px;
+}
+.section-title h2{
+ font-size:35px;
+ color:#e9a23b;
+ margin-bottom:10px;
+}
+.section-title p{color:#bbb;}
+
+.menu-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:25px;
+}
+.card{
+ background:#202020;
+ border-radius:12px;
+ overflow:hidden;
+ transition:.3s;
+}
+.card:hover{transform:translateY(-8px);}
+.card img{
+ width:100%;
+ height:190px;
+ object-fit:cover;
+}
+.card-info{padding:20px;}
+.card-info h3{margin-bottom:10px;}
+.card-info p{color:#bbb;line-height:1.5;}
+.price{
+ display:block;
+ color:#e9a23b;
+ margin-top:15px;
+ font-size:20px;
+ font-weight:bold;
+}
+
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:40px;
+ align-items:center;
+ background:#1a1a1a;
+}
+.about img{
+ width:100%;
+ border-radius:12px;
+}
+.about h2{
+ color:#e9a23b;
+ font-size:35px;
+ margin-bottom:20px;
+}
+.about p{
+ color:#ccc;
+ line-height:1.8;
+ margin-bottom:20px;
+}
+
+.gallery-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:15px;
+}
+.gallery-grid img{
+ width:100%;
+ height:220px;
+ object-fit:cover;
+ border-radius:10px;
+}
+
+.contact{
+ background:#1a1a1a;
+}
+.contact-box{
+ max-width:600px;
+ margin:auto;
+}
+.contact-box input,
+.contact-box textarea{
+ width:100%;
+ padding:15px;
+ margin-bottom:15px;
+ background:#292929;
+ color:white;
+ border:1px solid #444;
+ border-radius:5px;
+}
+.contact-box textarea{height:120px;}
+
+footer{
+ text-align:center;
+ background:#080808;
+ padding:30px;
+ color:#aaa;
+}
+footer span{color:#e9a23b;}
+
+@media(max-width:700px){
+ header{flex-direction:column;gap:15px;}
+ nav a{margin:0 6px;font-size:12px;}
+ .hero h1{font-size:38px;}
+ .about{grid-template-columns:1fr;}
+ .gallery-grid{grid-template-columns:1fr 1fr;}
+ section{padding:55px 6%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">ROYAL TASTE</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+ <div class="hero-content">
+  <h1>Enjoy Our <span>Delicious</span> Food</h1>
+  <p>
+   Welcome to Royal Taste Restaurant.
+   Experience delicious food, amazing flavors
+   and unforgettable moments.
+  </p>
+  <a href="#menu" class="btn">Explore Menu</a>
+ </div>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu">
+ <div class="section-title">
+  <h2>Our Special Menu</h2>
+  <p>Discover our delicious dishes</p>
+ </div>
+
+ <div class="menu-grid">
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+   <div class="card-info">
+    <h3>Italian Pizza</h3>
+    <p>Fresh cheese and delicious toppings.</p>
+    <span class="price">₹299</span>
+   </div>
+  </div>
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600">
+   <div class="card-info">
+    <h3>Classic Burger</h3>
+    <p>Juicy burger with fresh vegetables.</p>
+    <span class="price">₹199</span>
+   </div>
+  </div>
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600">
+   <div class="card-info">
+    <h3>Italian Pasta</h3>
+    <p>Creamy pasta with special sauce.</p>
+    <span class="price">₹249</span>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+ <div>
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800">
+ </div>
+ <div>
+  <h2>About Our Restaurant</h2>
+  <p>
+   Royal Taste is a fictional restaurant created
+   for a modern dining experience.
+   We believe great food creates beautiful memories.
+  </p>
+  <a href="#contact" class="btn">Contact Us</a>
+ </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery">
+ <div class="section-title">
+  <h2>Food Gallery</h2>
+  <p>A glimpse of our delicious world</p>
+ </div>
+
+ <div class="gallery-grid">
+  <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600">
+  <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600">
+  <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600">
+  <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600">
+  <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600">
+  <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=600">
+ </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+ <div class="section-title">
+  <h2>Contact Us</h2>
+  <p>We would love to hear from you</p>
+ </div>
+
+ <form class="contact-box" id="contactForm">
+  <input type="text" placeholder="Your Name" required>
+  <input type="email" placeholder="Your Email" required>
+  <input type="text" placeholder="Subject" required>
+  <textarea placeholder="Your Message" required></textarea>
+  <button class="btn" type="submit">Send Message</button>
+ </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+ <h2>ROYAL <span>TASTE</span></h2>
+ <p>Delicious Food | Beautiful Moments</p>
+ <p>© 2026 Royal Taste. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("contactForm")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+ alert("Thank you! Your message has been received.");
+ this.reset();
+});
+</script>
+
+</body>
+</html>
